@@ -1,3 +1,4 @@
 # -holbertonschool-binary_trees10-binary_tree_depth.c: Measures the depth of a node in a binary tree.
 11-binary_tree_size.c: Measures the size of a binary tree.
 12-binary_tree_leaves.c: Counts the leaves in a binary tree.
+13-binary_tree_nodes.c: Counts the nodes with at least 1 child in a binary tree.
